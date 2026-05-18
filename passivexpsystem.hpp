@@ -3,13 +3,13 @@
 
 #pragma once
 
-class PassiveXPSystem
+class passivexpsystem
 {
 public:
 // Constructor
-    PassiveXPSystem();
+    passiveXPSystem();
 
-// Main update function (called in loop)
+// Main update function gets called in loop
     void update(float deltaTime, bool isActive);
 
 // Getters (read-only access)
@@ -31,7 +31,7 @@ private:
     float xpPerSecond;
 
 // Internal helper functions
-    void updateXPPerSecond();
-    float xpRequiredForLevel(int level) const;
-    void checkLevelUp(bool isActive);
+    void updatexppersecond();
+    float xprequiredforlevel(int level) const;
+    void checklevelup(bool isActive);
 };

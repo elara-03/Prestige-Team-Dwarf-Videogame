@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 // This is the actual code implementation, its a work in progress but i think the foundation is sound.
 
 #include "passivexpsystem.hpp"
@@ -71,35 +70,4 @@ return currentlevel;
 // Getter: current XP
 float passivexpsystem::getxp() const {
 return currentxp;
-=======
-#include <iostream>
-#include "LevelUp.h"
-
-using namespace std;
-
-int main()
-{
-    LevelUp player;
-
-    player.displayStats();
-
-    player.addXP(150);
-    player.addTimePlayed(30);
-
-    player.displayStats();
-
-    // This is just to test reaching max level quickly
-    for (int i = 0; i < 100; i++)
-    {
-        player.addXP(500);
-    }
-
-    player.displayStats();
-
-    player.prestigePlayer();
-
-    player.displayStats();
-
-    return 0;
->>>>>>> a1b416a8e19be1039e01bc21583bb140b70671c4
 }
